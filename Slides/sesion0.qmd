@@ -1,0 +1,109 @@
+---
+title: "Antes de empezar"
+subtitle: "Minicurso de redes neuronales · Sesión 0: material preparatorio"
+author: "Bruno Candiotti"
+lang: es
+format:
+  revealjs:
+    theme: default
+    css: estilo.css
+    width: 1280
+    height: 720
+    slide-number: true
+    code-line-numbers: false
+    transition: none
+    footer: "Minicurso de redes neuronales · Sesión 0"
+    html-math-method:
+      method: katex
+      url: "katex/dist/"
+    embed-resources: true
+---
+
+## El minicurso en tres sesiones
+
+| Sesión | Tema | Práctica |
+|---|---|---|
+| 1 | La neurona y cómo aprende | cálculo a mano, PyTorch y TensorFlow Playground |
+| 2 | Arquitecturas: de una neurona a una red convolucional | Playground, convolución a mano y CNN Explainer |
+| 3 | Hiperparámetros | entrenar una CNN con imágenes reales de células sanguíneas |
+
+::: {.destacado}
+Cada sesión tiene unos 20 minutos de explicación y 40 de práctica en Google Colab.
+:::
+
+::: notes
+Presenta el plan completo para que el grupo sepa hacia dónde vamos: la sesión 3 termina con una red que clasifica células sanguíneas. Recuerda que la sesión 0 se hace por cuenta propia antes de la sesión 1.
+:::
+
+## Qué es la sesión 0
+
+Es una práctica de **30 a 45 minutos** que haces por tu cuenta antes de la primera clase.
+
+Al terminarla sabrás:
+
+- usar Google Colab: ejecutar celdas, guardar tu copia y activar la GPU;
+- lo mínimo de Python que usan los notebooks;
+- qué es un **tensor** y cómo se manipula con PyTorch;
+- ver una imagen como una matriz de números;
+- calcular una pendiente con autograd.
+
+::: {.destacado}
+Así, todo el tiempo de práctica de la sesión 1 queda para trabajar con la red neuronal.
+:::
+
+::: notes
+Aclara que no hace falta saber programar. Las celdas de texto explican cada paso y los ejercicios traen comprobación. Si alguien termina rápido, puede repetir las celdas de la sección c cambiando los números.
+:::
+
+## Cómo hacer la sesión 0
+
+1. Abre `Sesion0_Preparacion.ipynb` en Colab con **Archivo → Subir notebook**.
+2. Guarda tu copia con **Archivo → Guardar una copia en Drive**.
+3. Activa la GPU con **Entorno de ejecución → Cambiar tipo de entorno de ejecución → T4 GPU**.
+4. Ejecuta las celdas en orden y resuelve los ejercicios ✏️.
+5. Termina en la **lista de confirmación**. Si todo dice ✅, ya puedes empezar la sesión 1.
+
+::: notes
+Pide que lo hagan en el orden indicado. El paso 3 importa porque, si la GPU se activa después de ejecutar las celdas, Colab reinicia el entorno y hay que volver a ejecutarlas. La GPU no es obligatoria en esta sesión, pero se usa en la sesión 3.
+:::
+
+## Lo que más usarás en Colab
+
+- **▶ o Ctrl + Enter:** ejecuta una celda de código.
+- **Celda de texto:** doble clic para editarla.
+- **Archivo → Guardar una copia en Drive:** tus cambios quedan en tu Drive, no en el enlace original.
+- **Entorno de ejecución:** aquí eliges la GPU y reinicias el entorno si algo se atora.
+
+::: {.nota}
+Si una celda da error, revisa que hayas ejecutado las de arriba, porque cada celda puede usar variables creadas en las anteriores.
+:::
+
+::: notes
+Muestra estas opciones en pantalla antes de pedir a los alumnos que las usen. Si aparece un error difícil de ubicar, suele bastar con elegir Entorno de ejecución → Reiniciar sesión y volver a ejecutar desde la primera celda.
+:::
+
+## Requerimientos
+
+- Laptop con Google Chrome actualizado y conexión a internet estable.
+- Cuenta de Google para usar Colab.
+- No hace falta instalar nada en la computadora ni pagar nada.
+- Excel o Google Sheets, y papel y lápiz para los ejercicios a mano.
+- No se necesita experiencia previa en programación ni en estadística avanzada.
+
+::: notes
+Estos requerimientos son los que se envían a los alumnos. Confirma que todos tienen Chrome y una cuenta de Google antes de la clase, porque sin cuenta no pueden guardar su copia en Drive.
+:::
+
+## Antes de la primera sesión
+
+1. Entra a Colab con tu cuenta de Google.
+2. Ejecuta una celda de prueba, por ejemplo `print("hola")`.
+3. Comprueba que carga [playground.tensorflow.org](https://playground.tensorflow.org), que usaremos en la sesión 1.
+
+::: {.destacado}
+Si la celda de prueba o el Playground no cargan, avísalo antes de la clase para que no se pierda tiempo en el aula.
+:::
+
+::: notes
+El Playground de TensorFlow es el sitio de la práctica de las sesiones 1 y 2. Si una red escolar lo bloquea, conviene saberlo antes de la clase.
+:::
